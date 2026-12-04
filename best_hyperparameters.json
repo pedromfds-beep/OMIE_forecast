@@ -1,0 +1,17 @@
+{
+  "optimized_at": "2026-12-01T00:35:27.947961",
+  "best_rolling_mae": 39.57,
+  "validation_frequency": "15min",
+  "validation_horizon_hours": 48,
+  "rolling_validation_folds": 2,
+  "best_hyperparameters": {
+    "objective": "regression_l1",
+    "num_leaves": 31,
+    "learning_rate": 0.05,
+    "min_child_samples": 25,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_alpha": 0.05,
+    "reg_lambda": 0.1
+  }
+}

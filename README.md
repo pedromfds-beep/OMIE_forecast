@@ -6,14 +6,6 @@ Day-ahead electricity price forecasting for the Iberian Electricity Market (**OM
 
 Use Python 3.14 (the version used for the bundled model and pinned dependency versions), then install dependencies:
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-```
-
-On Windows, activate the environment with `.venv\Scripts\activate`.
-
 ## Commands
 
 Run commands through [cli.py](cli.py) from this directory (or from elsewhere; `cli.py` sets the project directory automatically):
